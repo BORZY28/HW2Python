@@ -1,0 +1,17 @@
+services:
+  api:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: python2026-hw2-api
+    ports:
+      - "8000:8000"
+    environment:
+      DATA_DIR: /app/data
+      RESULTS_DIR: /app/results
+      TOKEN_TTL_HOURS: "12"
+      MAX_WORKERS: "4"
+    volumes:
+      - ./backend/data:/app/data
+      - ./backend/results:/app/results
+    restart: unless-stopped

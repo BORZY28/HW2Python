@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.pytest_cache/
+.ruff_cache/
+backend/data/*
+!backend/data/.gitkeep
+backend/results/*
+!backend/results/.gitkeep
+results/task_a/*
+!results/task_a/.gitkeep
+results/task_b/*
+!results/task_b/.gitkeep
